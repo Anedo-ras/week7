@@ -1,0 +1,33 @@
+/* Popup styles */
+#popup {
+  width: 200px;
+  padding: 15px;
+  margin: 20px auto;
+  text-align: center;
+  background: #673ab7;
+  color: white;
+  border-radius: 8px;
+  opacity: 0;
+  transform: translateY(-50px);
+  transition: all 0.5s;
+}
+
+#popup.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Extra animation for JS trigger */
+.move {
+  animation: moveBox 1s forwards;
+}
+
+@keyframes moveBox {
+  from { transform: translateX(0); }
+  to { transform: translateX(200px); }
+}
+
